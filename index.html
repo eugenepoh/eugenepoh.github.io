@@ -8,12 +8,23 @@
   <meta name="theme-color" content="#142e3d">
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23142e3d'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia' font-size='36' fill='white'%3Ee%3C/text%3E%3C/svg%3E">
   <link rel="stylesheet" href="styles.css">
+  <style>
+    .header nav{flex-wrap:wrap}
+    #news{border-bottom:1px solid var(--line)}
+    #news h2{margin-bottom:32px}
+    #news article{display:grid;grid-template-columns:22% 1fr;gap:20px;border-top:1px solid var(--line);padding:30px 0}
+    #news time,#news summary{color:var(--accent);font-size:.94rem;font-weight:600;line-height:2}
+    #news h3{font-size:1.65rem;line-height:1.25}
+    #news p{max-width:70ch;color:var(--muted);margin:12px 0}
+    #news summary{cursor:pointer;padding:14px 0;border-top:1px solid var(--line)}
+    @media(max-width:680px){#news article{grid-template-columns:1fr;gap:8px}.header nav{gap:6px 12px}}
+  </style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="header wrap">
     <a class="wordmark" href="#home" aria-label="Eugene Poh home">eugene poh<span>.</span></a>
-    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
+    <nav aria-label="Main navigation"><a href="#about">About</a><a href="#research">Research</a><a href="#news">News</a><a href="#publications">Publications</a><a href="#contact">Contact <span aria-hidden="true">↗</span></a></nav>
   </header>
   <main id="main">
     <section class="hero wrap" id="home" aria-labelledby="hero-title">
@@ -39,8 +50,54 @@
       </div>
       <div class="methods"><span>MY APPROACH</span><p>Motor psychophysics <b>·</b> Computational modelling <b>·</b> HD-sEMG <b>·</b> Non-invasive brain stimulation <b>·</b> Neuropsychological testing</p></div>
     </div></section>
+    <section class="section wrap" id="news" aria-labelledby="news-title">
+      <span class="number">03 / NEWS</span>
+      <h2 id="news-title">News.</h2>
+      <!-- Add new articles here, newest first. Copy the article below and update its date, title, text and link. -->
+      <article>
+        <time datetime="2026-09">September 2026</time>
+        <div>
+          <h3>How does motor learning carry over to new situations?</h3>
+          <p>In <em>Topics in Cognitive Science</em>, we explore how people’s judgements of similarity shape the way they apply a learned movement to a new task.</p>
+          <a class="text-link" href="https://doi.org/10.1111/tops.70086">Read the paper ↗</a>
+        </div>
+      </article>
+      <article>
+        <time datetime="2026">2026</time>
+        <div>
+          <h3>Learning a movement while doing a second task</h3>
+          <p>Our study in the <em>European Journal of Neuroscience</em> examines how dividing attention between two tasks can help people adapt their movements without consciously changing strategy.</p>
+          <a class="text-link" href="https://doi.org/10.1111/ejn.70442">Read the paper ↗</a>
+        </div>
+      </article>
+      <details>
+        <summary>Earlier news</summary>
+        <article>
+          <time datetime="2022-10-19">19 October 2022</time>
+          <div>
+            <h3>First class honours for Tom Burda and John Darab</h3>
+            <p>Congratulations to Tom and John on their first class honours results! Tom studied how people respond to errors when learning to move with mirror-reversed feedback. John investigated how attention affects implicit adaptation when visual feedback follows a fixed path.</p>
+          </div>
+        </article>
+        <article>
+          <time datetime="2022-10-19">19 October 2022</time>
+          <div>
+            <h3>Nicole Russo talks to UOW News about motor learning</h3>
+            <p>Nicole completed her MEDI350 research project on attention and motor learning. She spoke with the University of Wollongong about her experience as a student researcher.</p>
+            <a class="text-link" href="https://www.uow.edu.au/newsroom/news/2022/budding-researcher-takes-a-trip-down-memory-lane.php">Read the interview ↗</a>
+          </div>
+        </article>
+        <article>
+          <time datetime="2022-08-25">25 August 2022</time>
+          <div>
+            <h3>Joining Macquarie University</h3>
+            <p>I joined Macquarie University to help establish its new Exercise and Sports Science program.</p>
+          </div>
+        </article>
+      </details>
+    </section>
     <section class="section wrap publications" id="publications" aria-labelledby="publications-title">
-      <div class="section-heading"><div><span class="number">03 / PUBLICATIONS</span><h2 id="publications-title">Publications.</h2></div><a class="text-link" href="https://scholar.google.com/citations?user=ecUaIG4AAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
+      <div class="section-heading"><div><span class="number">04 / PUBLICATIONS</span><h2 id="publications-title">Publications.</h2></div><a class="text-link" href="https://scholar.google.com/citations?user=ecUaIG4AAAAJ&amp;hl=en">Google Scholar <span aria-hidden="true">↗</span></a></div>
       <section class="publication-group" id="papers" aria-labelledby="papers-title"><h3 class="publication-group-title" id="papers-title">Journal papers</h3>
       <article class="paper"><span class="paper-year">2026</span><div><p class="journal">Topics in Cognitive Science, e70086</p><h4><a href="https://doi.org/10.1111/tops.70086">Generalization of Motor Learning in Psychological Space <span aria-hidden="true">↗</span></a></h4><p class="authors"><strong>E Poh</strong>, N Al-Fawakhiri, R Tam, SD McDougle, JA Taylor</p></div></article>
       <article class="paper"><span class="paper-year">2026</span><div><p class="journal">European Journal of Neuroscience 63 (4), e70442</p><h4><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ecUaIG4AAAAJ&amp;citation_for_view=ecUaIG4AAAAJ:Se3iqnhoufwC">Benefits of Dual‐Tasking on Implicit Sensorimotor Adaptation <span aria-hidden="true">↗</span></a></h4><p class="authors">B Miller‐Mills, T Kwan, TJ Carroll, <strong>E Poh</strong></p></div></article>
@@ -52,7 +109,7 @@
       <article class="paper"><span class="paper-year">2013</span><div><p class="journal">Acta Physiologica 207 (2), 385–396</p><h4><a href="https://scholar.google.com/citations?view_op=view_citation&amp;hl=en&amp;user=ecUaIG4AAAAJ&amp;citation_for_view=ecUaIG4AAAAJ:u-x6o8ySG0sC">Ipsilateral corticospinal responses to ballistic training are similar for various intensities and timings of TMS <span aria-hidden="true">↗</span></a></h4><p class="authors"><strong>E Poh</strong>, S Riek, TJ Carroll</p></div></article>
       </section>
     </section>
-    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="wrap section contact-grid"><div><span class="number">04 / CONTACT</span><h2 id="contact-title">Let’s connect.</h2><p>Interested in motor learning, research collaboration or postgraduate study? I’d be happy to hear from you.</p><a class="email" href="mailto:e.poh@uq.edu.au">e.poh@uq.edu.au <span aria-hidden="true">↗</span></a></div><div class="contact-details"><p>The University of Queensland<br>School of Human Movement<br>and Nutrition Sciences<br>Brisbane, Australia</p><div class="profile-links"><a href="https://scholar.google.com/citations?user=ecUaIG4AAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://about.uq.edu.au/experts/46667">UQ profile ↗</a><a href="https://orcid.org/0000-0003-1719-000X">ORCID ↗</a><a href="https://www.linkedin.com/in/eugene-poh-9888a994/">LinkedIn ↗</a></div></div></div></section>
+    <section class="contact" id="contact" aria-labelledby="contact-title"><div class="wrap section contact-grid"><div><span class="number">05 / CONTACT</span><h2 id="contact-title">Let’s connect.</h2><p>Interested in motor learning, research collaboration or postgraduate study? I’d be happy to hear from you.</p><a class="email" href="mailto:e.poh@uq.edu.au">e.poh@uq.edu.au <span aria-hidden="true">↗</span></a></div><div class="contact-details"><p>The University of Queensland<br>School of Human Movement<br>and Nutrition Sciences<br>Brisbane, Australia</p><div class="profile-links"><a href="https://scholar.google.com/citations?user=ecUaIG4AAAAJ&amp;hl=en">Google Scholar ↗</a><a href="https://about.uq.edu.au/experts/46667">UQ profile ↗</a><a href="https://orcid.org/0000-0003-1719-000X">ORCID ↗</a><a href="https://www.linkedin.com/in/eugene-poh-9888a994/">LinkedIn ↗</a></div></div></div></section>
   </main>
   <footer class="wrap"><p class="acknowledgement">On the lands that we study, we walk, and we live, we acknowledge and respect the traditional custodians and cultural knowledge holders of these lands.</p><div class="footer-bottom"><span>© 2026 Eugene Poh</span><a href="#home">Back to top ↑</a></div></footer>
 </body>
