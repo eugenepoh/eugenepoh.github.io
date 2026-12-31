@@ -22,6 +22,4 @@ Only change the domain after reviewing the new site. Set `www.eugenepoh.com` in 
 
 ## Publication list
 
-Journal papers and preprints are grouped separately, newest first in each section, without displayed category counts. Conference contributions and the doctoral thesis are excluded.
-
-Sources: https://scholar.google.com/citations?user=ecUaIG4AAAAJ&hl=en (checked 19 September 2026). The two retained preprint records are listed separately. The incorrect three-author Top-down effects entry is excluded. This is a static snapshot; future additions require an edit.
+Only published journal papers are listed, newest first. Update the list manually when a new article is published.
